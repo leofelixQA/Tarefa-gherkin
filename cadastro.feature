@@ -13,10 +13,14 @@ E finalizar a compra
 Então deve exibir uma mensagem de confirmação "Obrigado. Seu pedido foi recebido." 
 
 
-Cenário: Campo E-mail vazio
-Quando eu deixar de preencher o campo e-mail do cadastro
+Cenário: Campo E-mail formato inválido
+Quando eu preencher o campo e-mail com formato de e-mail inválido
 E finalizar a compra
-Então deve exibir mensagem de alerta O campo "Endereço de e-mail" é um campo obrigatório.
+Então deve exibir mensagem de alerta O campo "Endereço de e-mail" não é um endereço de e-mail válido.
+
+Cenário: Campos obrigatórios vazios
+Quando eu finalizar a compra sem preencher os campos obrigatórios
+Então deve exibir a mensagem "campos com asterisco são obrigatórios"
 
 Esquema do Cenário: Multiplos Cadastros
 Quando eu preencher o campo <nome>

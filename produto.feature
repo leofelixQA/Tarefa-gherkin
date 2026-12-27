@@ -22,6 +22,12 @@
             Quando eu clicar em comprar sem configurar o produto
             Então deve exibir a mensagem "Selecione uma das opções do produto antes de adicioná-lo ao carrinho."
 
+            Cenário: Comprar mais de 10 produtos
+            Quando eu tentar selecionar quantidade de produto superior a 10
+            E clicar em comprar
+            Então deve exibir a mensagem de alerta "quantidade acima do permitido"
+
+
             Esquema do Cenário: Configurar produto
             Quando eu selecionar as <caracteristicas do produto>
             E clicar em comprar
