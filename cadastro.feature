@@ -27,7 +27,10 @@
             Então deve exibir a <mensagem>
 
             Exemplos:
-            | email            | mensagem                     |
-            | "@maria.com"     | "formato de e-mail inválido" |
-            | "maria@@aff.com" | "formato de e-mail inválido" |
-            | "maria_ebac.com" | "formato de e-mail inválido" |
+            | email                   | mensagem                             |
+            | "maria@hotmail.com"     | "Obrigado. Seu pedido foi recebido." |
+            | "leonardo2027@ebac.com" | "Obrigado. Seu pedido foi recebido." |
+            | "pedropastor@gmail.com" | "Obrigado. Seu pedido foi recebido." |
+            | "@maria.com"            | "formato de e-mail inválido"         |
+            | "maria@@aff.com"        | "formato de e-mail inválido"         |
+            | "maria_ebac.com"        | "formato de e-mail inválido"         |

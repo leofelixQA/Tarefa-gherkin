@@ -36,7 +36,7 @@
             Exemplos:
             | tamanho   | cor       | quantidade | mensagem                                  |
             | "size S"  | "verde"   | "1"        | "produto enviado ao carrinho com sucesso" |
-            | "size XL" | "amarelo" | "5"        | "produto enviado ao carrinho com sucesso" |
+            | "size XL" | "amarelo" | "10"       | "produto enviado ao carrinho com sucesso" |
             | "size X"  | "azul"    | "11"       | "quantidade acima do permitido"           |
-            | "size L"  | "roxo"    | "12"       | "quantidade acima do permitido"           |
+            | "size L"  | "roxo"    | "0"        | "quantidade inválida"                     |
 
