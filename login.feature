@@ -29,9 +29,9 @@
 
             Exemplos:
             | usuario           | senha           | mensagem              |
-            | "joão@ebac.com"   | "senha123"      | "Olá João!"           |
-            | "josé@ebac.com"   | "senhaabc"      | "Olá José!"           |
-            | "Mario@@ebac.com" | "senhasenha"    | "usuário inexistente" |
-            | "@joseebac.com"   | "senha123senha" | "usuário inexistente" |
+            | "joão@ebac.com"   | "Senha123"      | "Olá João!"           |
+            | "josé@ebac.com"   | "Senhaabc"      | "Olá José!"           |
+            | "Mario@@ebac.com" | "Senhasenha"    | "usuário inexistente" |
+            | "@joseebac.com"   | "Senha123senha" | "usuário inexistente" |
             | "Mario@ebac.com"  | "aff123"        | "senha inválida"      |
-            | "Mario@ebac.com"  | "eba"           | "senha inválida"      |
+            | "Mario@ebac.com"  | "0123"          | "senha inválida"      |
