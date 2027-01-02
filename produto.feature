@@ -29,11 +29,14 @@
 
 
             Esquema do Cenário: Configurar produto
-            Quando eu selecionar as <caracteristicas do produto>
+            Quando eu selecionar <cor>,<tamanho>,<quantidade>
             E clicar em comprar
             Então deve exibir a <mensagem> de sucesso
 
             Exemplos:
-            | caracteristicas do produto | mensagem                                 |
-            | "size xs s m l xl"         | "produto foi adicionado no seu carrinho" |
-            |"color blue orange red"|
+            | tamanho   | cor       | quantidade | mensagem                                  |
+            | "size S"  | "verde"   | "1"        | "produto enviado ao carrinho com sucesso" |
+            | "size XL" | "amarelo" | "5"        | "produto enviado ao carrinho com sucesso" |
+            | "size X"  | "azul"    | "11"       | "quantidade acima do permitido"           |
+            | "size L"  | "roxo"    | "12"       | "quantidade acima do permitido"           |
+

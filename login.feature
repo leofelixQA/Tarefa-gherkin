@@ -28,7 +28,10 @@
             Então deve exibir a <mensagem> de sucesso
 
             Exemplos:
-            | usuario          | senha        | mensagem     |
-            | "joão@ebac.com"  | "senha123"   | "Olá João!"  |
-            | "josé@ebac.com"  | "senhaabc"   | "Olá José!"  |
-            | "Mario@ebac.com" | "senhasenha" | "Olá Mário!" |
+            | usuario           | senha           | mensagem              |
+            | "joão@ebac.com"   | "senha123"      | "Olá João!"           |
+            | "josé@ebac.com"   | "senhaabc"      | "Olá José!"           |
+            | "Mario@@ebac.com" | "senhasenha"    | "usuário inexistente" |
+            | "@joseebac.com"   | "senha123senha" | "usuário inexistente" |
+            | "Mario@ebac.com"  | "aff123"        | "senha inválida"      |
+            | "Mario@ebac.com"  | "eba"           | "senha inválida"      |
